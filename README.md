@@ -1,82 +1,99 @@
+<div align="center">
+  <img src="assets/hero.svg" alt="Sohail Mulla, software engineer. I design the data, then the interface." width="100%" />
+</div>
 
+<img src="assets/rule.svg" alt="" width="100%" />
 
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="40px">, I'm Sohail Mulla.</h1>
-<h3 align="center">I'm a Web Developer from India.</h3>
+### `01` About
 
+I'm a Computer Science & Engineering student in Mumbra, Thane, finishing my B.E. in 2027 with a specialisation in IoT, Cybersecurity and Blockchain.
 
-## 🙋‍♂️ About Me
+I build full-stack products end to end: **QRGrow**, an AI review platform for local businesses; **FoneZone**, an ERP that follows a phone repair from intake to pickup across three roles; and a campus issue app where students report a problem with a photo and tag the faculty responsible.
 
-- 🔭 I’m currently working on **A 3D Personal Portfolio using Next.js**
-- 🌱 I’m currently learning **Amazon Web Service (AWS).**
+Before the code, I spent four months selling mobile loans on the ground for IDFC FIRST Bank, which is where I learned to explain complicated things to people who do not care about the jargon.
 
-- 👯 I’m looking to collaborate on **OpenSource Projects**
+Final year of my B.E. at Lokmanya Tilak College of Engineering, and looking for a software developer or web developer role.
 
-- 👨‍💻 All of my projects are available at **[My Portfolio](https://sohailmulla.netlify.app)** 
+### `02` Connect
 
-- 📫 How to reach me **sohailmulla901@gmail.com**
+<div align="center">
 
-- ⚡ Fun fact **I play video games and go to the GYM very often.**
+<a href="https://github.com/SohailMulla"><img src="https://img.shields.io/badge/GitHub-SohailMulla-14100B?style=for-the-badge&amp;logo=github&amp;logoColor=F0B34A&amp;labelColor=07080A" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/sohail-mulla-013733239"><img src="https://img.shields.io/badge/LinkedIn-sohail--mulla-14100B?style=for-the-badge&amp;labelColor=07080A" alt="LinkedIn"></a>
+<a href="https://sohailmulla-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-live-14100B?style=for-the-badge&amp;logo=vercel&amp;logoColor=F0B34A&amp;labelColor=07080A" alt="Portfolio"></a>
+<a href="mailto:sohailmulla901@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hello-14100B?style=for-the-badge&amp;logo=gmail&amp;logoColor=F0B34A&amp;labelColor=07080A" alt="Email"></a>
 
-## 🚀 Languages and Tools:
+</div>
 
-<p align="left"> 
-    <!-- <a href="https://www.java.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png"/> </a> -->
-    <a href="https://reactjs.org/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/react-native.png"/> </a>
-    <!-- <a href="https://spring.io/projects/spring-boot" target="_blank"> <img src="https://img.icons8.com/color/48/000000/spring-logo.png"/> </a>  -->
-    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://img.icons8.com/color/48/000000/javascript.png"/> </a> 
-    <a href="https://www.w3.org/html/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/html-5.png"/> </a> 
-    <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/css3.png"/> </a> 
-    <a href="https://getbootstrap.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/bootstrap.png"/> </a> 
-     <a href="https://www.python.org" target="_blank"> <img src="https://img.icons8.com/color/48/000000/python.png"/> </a> 
-    <a style="padding-right:8px;" href="https://nodejs.org" target="_blank"> <img src="https://img.icons8.com/color/48/000000/nodejs.png"/> </a> 
-    <a style="padding-right:8px;" href="https://www.mysql.com/" target="_blank"> <img src="https://img.icons8.com/fluent/50/000000/mysql-logo.png"/> </a>
-    <a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="48" height="48"/> </a> 
-    <!-- <a href="https://firebase.google.com/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/firebase.png"/> </a>  -->
-    <a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="45" height="45"/> </a>   
-    <a href="https://git-scm.com/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/git.png"/> </a> 
-    <a href="https://www.jenkins.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="48" height="48"/> </a> 
-    <!-- <a href="https://redux.js.org" target="_blank"> <img src="https://img.icons8.com/color/48/000000/redux.png"/> </a> -->
-    <a href="https://expressjs.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a>
-</p>
+### `03` Stack
 
-[![React Badge](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)](#)  [![Javascript Badge](https://img.shields.io/badge/-Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)](#) [![Typescript Badge](https://img.shields.io/badge/-Typescript-007acc?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007acc)](#) [![Nodejs Badge](https://img.shields.io/badge/-Nodejs-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)](#) [![GraphQL Badge](https://img.shields.io/badge/-GraphQl-e535ab?style=for-the-badge&labelColor=black&logo=node.js&logoColor=e535ab)](#) 
-<br/>
+**Languages**<br>
+<img src="https://img.shields.io/badge/Python-14100B?style=flat-square&amp;logo=python&amp;logoColor=F0B34A" alt="Python">
+<img src="https://img.shields.io/badge/JavaScript-14100B?style=flat-square&amp;logo=javascript&amp;logoColor=F0B34A" alt="JavaScript">
+<img src="https://img.shields.io/badge/C-14100B?style=flat-square&amp;logo=c&amp;logoColor=F0B34A" alt="C">
+<img src="https://img.shields.io/badge/Java-14100B?style=flat-square&amp;logo=openjdk&amp;logoColor=F0B34A" alt="Java">
+<img src="https://img.shields.io/badge/HTML5-14100B?style=flat-square&amp;logo=html5&amp;logoColor=F0B34A" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3-14100B?style=flat-square&amp;logo=css&amp;logoColor=F0B34A" alt="CSS3">
 
-<p align="center">
-    <a href="https://github.com/SohailMulla/github-readme-streak-stats">
-        <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Sohail Mulla's streak" src="https://github-readme-streak-stats.herokuapp.com/?user=SohailMulla&theme=black-ice&hide_border=true&stroke=0000&background=060A0CD0"/>
-    </a>
-</p>
+**Web & data**<br>
+<img src="https://img.shields.io/badge/React-14100B?style=flat-square&amp;logo=react&amp;logoColor=F0B34A" alt="React">
+<img src="https://img.shields.io/badge/Next.js-14100B?style=flat-square&amp;logo=nextdotjs&amp;logoColor=F0B34A" alt="Next.js">
+<img src="https://img.shields.io/badge/MongoDB-14100B?style=flat-square&amp;logo=mongodb&amp;logoColor=F0B34A" alt="MongoDB">
+<img src="https://img.shields.io/badge/Supabase-14100B?style=flat-square&amp;logo=supabase&amp;logoColor=F0B34A" alt="Supabase">
+<img src="https://img.shields.io/badge/Firebase-14100B?style=flat-square&amp;logo=firebase&amp;logoColor=F0B34A" alt="Firebase">
 
-## 📊 My Github Stats
+**Mobile & hardware**<br>
+<img src="https://img.shields.io/badge/Flutter-14100B?style=flat-square&amp;logo=flutter&amp;logoColor=F0B34A" alt="Flutter">
+<img src="https://img.shields.io/badge/ESP32-14100B?style=flat-square&amp;logo=espressif&amp;logoColor=F0B34A" alt="ESP32">
+<img src="https://img.shields.io/badge/RFID-14100B?style=flat-square" alt="RFID">
+<img src="https://img.shields.io/badge/KiCad-14100B?style=flat-square&amp;logo=kicad&amp;logoColor=F0B34A" alt="KiCad">
 
-  <br/>
-    <a href="https://github.com/SohailMulla/github-readme-stats"><img alt="Sohail Mulla's Github Stats" src="https://github-readme-stats.vercel.app/api?username=SohailMulla&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117" /></a>
-  <a href="https://github.com/SohailMulla/github-readme-stats"><img alt="Sohail Mulla's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SohailMulla&langs_count=8&count_private=true&layout=compact&theme=react&hide_border=true&bg_color=0D1117" /></a>
-  <br/>
-  <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
+**Tools & cloud**<br>
+<img src="https://img.shields.io/badge/Git-14100B?style=flat-square&amp;logo=git&amp;logoColor=F0B34A" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-14100B?style=flat-square&amp;logo=github&amp;logoColor=F0B34A" alt="GitHub">
+<img src="https://img.shields.io/badge/Docker-14100B?style=flat-square&amp;logo=docker&amp;logoColor=F0B34A" alt="Docker">
+<img src="https://img.shields.io/badge/AWS%20basics-14100B?style=flat-square" alt="AWS basics">
+<img src="https://img.shields.io/badge/Google%20Cloud%20basics-14100B?style=flat-square&amp;logo=googlecloud&amp;logoColor=F0B34A" alt="Google Cloud basics">
 
+**AI & data**<br>
+<img src="https://img.shields.io/badge/NumPy-14100B?style=flat-square&amp;logo=numpy&amp;logoColor=F0B34A" alt="NumPy">
+<img src="https://img.shields.io/badge/Pandas-14100B?style=flat-square&amp;logo=pandas&amp;logoColor=F0B34A" alt="Pandas">
+<img src="https://img.shields.io/badge/Scikit--learn-14100B?style=flat-square&amp;logo=scikitlearn&amp;logoColor=F0B34A" alt="Scikit-learn">
 
-<br/>
-<br/>
+### `04` Selected work
 
-<a href="https://github.com/SohailMulla/github-readme-activity-graph"><img alt="Sohail Mulla's Activity Graph" src="https://activity-graph.herokuapp.com/graph?username=SohailMulla&bg_color=0D1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&hide_border=true" /></a>
+| Project | What it is | Built with |
+| :--- | :--- | :--- |
+| **[QRGrow](https://qrgrow.in)**<br>live · [code](https://github.com/SohailMulla/qr-grow-app) | AI review platform for local businesses. Customers scan a QR code and get multi-language Google review suggestions; owners add social links to lift their Google presence. | `Next.js` `MongoDB` `Supabase` |
+| **[FoneZone](https://fonezone-liard.vercel.app)**<br>live · [code](https://github.com/SohailMulla/major_project) | ERP and repair tracking for a phone repair business. Three role-based dashboards: customers watch repair status, admins manage the jobs, technicians push updates. | `Next.js` `MongoDB` `Supabase` |
+| **[Gully Strike](https://sohailmulla.github.io/gully-strike/)**<br>play · [code](https://github.com/SohailMulla/gully-strike) | Browser 3D first-person shooter: five weapons, two maps, bots. Built for touch, plays on a phone held sideways. | `JavaScript` `3D` `Mobile` |
+| **[Apex Racer](https://sohailmulla.github.io/apex-racer/)**<br>play · [code](https://github.com/SohailMulla/apex-racer) | Apex GP, a top-down arcade racer for the browser. Tight corners, arcade handling. | `Next.js` `TypeScript` |
+| **[Portfolio](https://sohailmulla-portfolio.vercel.app/)**<br>live · [code](https://github.com/SohailMulla/portfolio) | The site this page is dressed to match: Next.js 15, TypeScript, and a real three.js WebGL hero. | `Next.js` `three.js` |
 
-<br/>
-<br/>
+### `05` By the numbers
 
-## Connect with me:
-<p align="left">
+<div align="center">
 
- <a href = "https://www.linkedin.com/in/subham-raoniar/"><img src="[https://img.icons8.com/fluent/48/000000/linkedin.png](https://www.linkedin.com/in/sohail-mulla-013733239/)"/></a> 
-<a href = "https://twitter.com/_mulla_sohail"><img src="https://img.icons8.com/fluent/48/000000/twitter.png"/></a>
-<a href = "https://www.instagram.com/mulla_sohail_/"><img src="https://img.icons8.com/fluent/48/000000/instagram-new.png"/></a>
-<!-- <a href = "https://www.youtube.com/channel/UC-NXT1lYAOPa3lrgWXqvuHA"><img src="https://img.icons8.com/color/48/000000/youtube-play.png"/></a> -->
+<table>
+  <tr>
+    <td><img src="https://github-readme-stats.vercel.app/api?username=SohailMulla&amp;show_icons=true&amp;hide_border=true&amp;bg_color=07080A&amp;title_color=F0B34A&amp;icon_color=F0B34A&amp;text_color=B6B2A8&amp;rank_icon=github&amp;hide=prs,issues,contribs&amp;card_width=400&amp;custom_title=Sohail%20Mulla" alt="GitHub stats" /></td>
+    <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SohailMulla&amp;layout=compact&amp;hide_border=true&amp;bg_color=07080A&amp;title_color=F0B34A&amp;text_color=B6B2A8&amp;langs_count=6&amp;card_width=400&amp;hide_progress=true" alt="Most used languages" /></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="https://streak-stats.demolab.com?user=SohailMulla&amp;hide_border=true&amp;background=07080A&amp;ring=F0B34A&amp;fire=FFD58C&amp;currStreakNum=F3EFE6&amp;currStreakLabel=F0B34A&amp;sideNums=F3EFE6&amp;sideLabels=B6B2A8&amp;dates=7E838D" alt="Contribution streak" /></td>
+  </tr>
+</table>
 
-</p>
+</div>
 
-## ❤ Views and Followers
-<a href="https://github.com/Meghna-DAS/github-profile-views-counter">
-    <img src="https://komarev.com/ghpvc/?username=SohailMulla">
-</a>
-<a href="https://github.com/SohailMulla?tab=followers"><img src="https://img.shields.io/github/followers/SohailMulla?label=Followers&style=social" alt="GitHub Badge"></a>
+<img src="assets/rule.svg" alt="" width="100%" />
+
+<div align="center">
+
+**Open to software developer and web developer roles.**
+
+If you have a product that needs building, or a team that needs a fast learner, my inbox is open.
+
+[sohailmulla901@gmail.com](mailto:sohailmulla901@gmail.com)
+
+</div>
