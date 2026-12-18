@@ -62,13 +62,38 @@ Final year of my B.E. at Lokmanya Tilak College of Engineering, and looking for 
 
 ### `04` Selected work
 
-| Project | What it is | Built with |
-| :--- | :--- | :--- |
-| **[QRGrow](https://qrgrow.in)**<br>live · [code](https://github.com/SohailMulla/qr-grow-app) | AI review platform for local businesses. Customers scan a QR code and get multi-language Google review suggestions; owners add social links to lift their Google presence. | `Next.js` `MongoDB` `Supabase` |
-| **[FoneZone](https://fonezone-liard.vercel.app)**<br>live · [code](https://github.com/SohailMulla/major_project) | ERP and repair tracking for a phone repair business. Three role-based dashboards: customers watch repair status, admins manage the jobs, technicians push updates. | `Next.js` `MongoDB` `Supabase` |
-| **[Gully Strike](https://sohailmulla.github.io/gully-strike/)**<br>play · [code](https://github.com/SohailMulla/gully-strike) | Browser 3D first-person shooter: five weapons, two maps, bots. Built for touch, plays on a phone held sideways. | `JavaScript` `3D` `Mobile` |
-| **[Apex Racer](https://sohailmulla.github.io/apex-racer/)**<br>play · [code](https://github.com/SohailMulla/apex-racer) | Apex GP, a top-down arcade racer for the browser. Tight corners, arcade handling. | `Next.js` `TypeScript` |
-| **[Portfolio](https://sohailmulla-portfolio.vercel.app/)**<br>live · [code](https://github.com/SohailMulla/portfolio) | The site this page is dressed to match: Next.js 15, TypeScript, and a real three.js WebGL hero. | `Next.js` `three.js` |
+<table>
+  <tr>
+    <th align="left" width="150">Project</th>
+    <th align="left">What it is</th>
+    <th align="left" width="150">Built with</th>
+  </tr>
+  <tr>
+    <td><b><a href="https://qrgrow.in">QRGrow</a></b><br><sub>live · <a href="https://github.com/SohailMulla/qr-grow-app">code</a></sub></td>
+    <td>AI review platform for local businesses. Customers scan a QR code and get multi-language Google review suggestions; owners add social links to lift their Google presence.</td>
+    <td><code>Next.js</code> <code>MongoDB</code> <code>Supabase</code></td>
+  </tr>
+  <tr>
+    <td><b><a href="https://fonezone-liard.vercel.app">FoneZone</a></b><br><sub>live · <a href="https://github.com/SohailMulla/major_project">code</a></sub></td>
+    <td>ERP and repair tracking for a phone repair business. Three role-based dashboards: customers watch repair status, admins manage the jobs, technicians push updates.</td>
+    <td><code>Next.js</code> <code>MongoDB</code> <code>Supabase</code></td>
+  </tr>
+  <tr>
+    <td><b><a href="https://sohailmulla.github.io/gully-strike/">Gully Strike</a></b><br><sub>play · <a href="https://github.com/SohailMulla/gully-strike">code</a></sub></td>
+    <td>Browser 3D first-person shooter: five weapons, two maps, bots. Built for touch, plays on a phone held sideways.</td>
+    <td><code>JavaScript</code> <code>3D</code> <code>Mobile</code></td>
+  </tr>
+  <tr>
+    <td><b><a href="https://sohailmulla.github.io/apex-racer/">Apex Racer</a></b><br><sub>play · <a href="https://github.com/SohailMulla/apex-racer">code</a></sub></td>
+    <td>Apex GP, a top-down arcade racer for the browser. Tight corners, arcade handling.</td>
+    <td><code>Next.js</code> <code>TypeScript</code></td>
+  </tr>
+  <tr>
+    <td><b><a href="https://sohailmulla-portfolio.vercel.app/">Portfolio</a></b><br><sub>live · <a href="https://github.com/SohailMulla/portfolio">code</a></sub></td>
+    <td>The site this page is dressed to match: Next.js 15, TypeScript, and a real three.js WebGL hero.</td>
+    <td><code>Next.js</code> <code>three.js</code></td>
+  </tr>
+</table>
 
 ### `05` By the numbers
 
