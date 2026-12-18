@@ -69,7 +69,7 @@ Final year of my B.E. at Lokmanya Tilak College of Engineering, and looking for 
     <th align="left" width="150">Built with</th>
   </tr>
   <tr>
-    <td><b><a href="https://qrgrow.in">QRGrow</a></b><br><sub>live · <a href="https://github.com/SohailMulla/qr-grow-app">code</a></sub></td>
+    <td><b><a href="https://qrgrow.in">QRGrow</a></b><br><sub>live</sub></td>
     <td>AI review platform for local businesses. Customers scan a QR code and get multi-language Google review suggestions; owners add social links to lift their Google presence.</td>
     <td><code>Next.js</code> <code>MongoDB</code> <code>Supabase</code></td>
   </tr>
